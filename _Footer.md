@@ -1,1 +1,0 @@
-Running Household Appliances Identifier - Simone Colucci
